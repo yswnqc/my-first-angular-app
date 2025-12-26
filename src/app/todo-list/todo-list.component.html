@@ -1,0 +1,6 @@
+<div class="list-container">
+    <h1>Todo List</h1>
+    <mat-card *ngFor="let item of todoItems" appearance= "outlined" class="todo-card">
+        <mat-card-content>{{ item.title }}</mat-card-content>
+    </mat-card>
+</div>
